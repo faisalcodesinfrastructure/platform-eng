@@ -1,0 +1,10 @@
+# Sub-repos — independent Git repositories, never commit these here
+platform-infra/
+golden-app/
+platform-backstage/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/settings.json
